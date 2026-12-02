@@ -1,26 +1,32 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "meetings": [
-    { "time": "09:15", "title": "HOURS + Month Summary", "client": false },
-    { "time": "10:15", "title": "Harald / Doug", "client": false },
-    { "time": "10:45", "title": "NSY photos + email signature", "client": false },
-    { "time": "11:30", "title": "Design Dept Challenge — 1 material", "client": false },
+    { "time": "09:15", "title": "Lanseringsstrategi for Fæbrik", "client": false },
+    { "time": "10:30", "title": "Kopinor presentation for Linn", "client": false },
+    { "time": "10:30", "title": "NSY illy proposal + other bits Kristin sent", "client": false },
+    { "time": "10:30", "title": "Customer Xmas cards", "client": false },
+    { "time": "11:00", "title": "UDIR magasiner — Ukentlig møte", "client": false },
     { "time": "12:00", "title": "🥪 Lunch", "client": false },
     { "time": "12:30", "title": "Mikael / Doug", "client": false },
-    { "time": "13:30", "title": "NSY illy proposal", "client": false },
-    { "time": "14:00", "title": "Check ferie and overtime", "client": false },
-    { "time": "14:30", "title": "Timepriser 2027 og overtidsbetaling", "client": false },
-    { "time": "15:30", "title": "Kopinor presentation for Linn", "client": false }
+    { "time": "13:00", "title": "Redaksjon interne kanaler", "client": false },
+    { "time": "13:30", "title": "Udir graphics for Harald", "client": false },
+    { "time": "14:00", "title": "Prep presentations for Nils + Karoline annual reviews", "client": false }
   ],
   "action_items": [
-    "Log all November hours today so the month can be summarised, as Linn asked in #hammer-time.",
-    "Build the Udir Leselyst website mockup from Mikael's brief (mobile front page, 'Tips til å få barna til å lese mer' with four icon list items).",
-    "Bring design help to the 10:15 with Harald, who said he needs some design input.",
-    "Rework the client Christmas card ideas with Karoline, possibly reusing last year's matchbox sticker designs as Linn suggested.",
-    "Note that you're on the office cleaning team (ordensteam) this week with Nils and Torgeir."
+    "Fix the embedded-font problem in the Udir templates Kristin Ålmo flagged as urgent, or decide whether to switch to a free font.",
+    "Do a walkthrough with Nils on Etter planen and ask Udir for the missing factbox content before his Wednesday 17:00 deadline.",
+    "Set up the budget for UNS 2 as Linn requested in #31900-uns-2.",
+    "Prep the annual review presentations for Nils and Karoline using Linn's guidance on salary and time off.",
+    "Resolve the 8 December clash between the after:tech workshop with Snorre and the Udir LSV all-day workshop Mikael invited you to.",
+    "Note the Etter planen draft review at Udir on Monday 7 December at 14:30, with Nils attending."
   ],
   "needs_reply": [
-    { "source": "gmail", "from": "Linn Isaksen", "summary": "Still waiting on you or Snorre to look into Adobe's notice about a new user's licence being billed separately." },
-    { "source": "gmail", "from": "Linn Isaksen", "summary": "Calendar invite to discuss how film projects are shared out, Wed 9 Dec 15:00–16:00; needs an RSVP." }
+    { "source": "slack", "from": "Kristin Ålmo", "summary": "Embedded font in the Udir templates isn't working; asks how to fix it and whether to switch to a free font." },
+    { "source": "slack", "from": "Nils Eivind Hausken", "summary": "Asks if you're in the office today, whether to request missing Etter planen factbox content, and confirms his Wednesday 17:00 deadline." },
+    { "source": "slack", "from": "Bureau (#30-under-30-ext)", "summary": "Wants to book the 30u30 internal evaluation on Mon 7 Dec 13–16 and pick a client evaluation slot on 15 or 16 Dec." },
+    { "source": "slack", "from": "Mikael Lunde", "summary": "Asks whether you can join Udir's all-day LSV workshop on 8 December." },
+    { "source": "gmail", "from": "Fartein Rudjord (Norad)", "summary": "Invite to the Norad animation follow-up on image usage, now moved to Thursday 10:00; needs an RSVP." },
+    { "source": "gmail", "from": "jonlf@after.tech", "summary": "Invite to after:tech tactical marketing discussions on Tue 8 Dec 11:00–12:30; needs an RSVP." },
+    { "source": "gmail", "from": "hannahringheim@gmail.com", "summary": "Enquiry about a designer/art director role at Newslab." }
   ]
 }
