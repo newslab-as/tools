@@ -1,25 +1,32 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "meetings": [
-    { "time": "09:15", "title": "Norad timeline", "client": false },
-    { "time": "10:00", "title": "Oppfølging Animasjonsfilm om norsk bistands historie", "client": true },
+    { "time": "09:00", "title": "Customer Xmas cards", "client": false },
+    { "time": "10:00", "title": "Oliver health check", "client": false },
+    { "time": "11:00", "title": "Kjapp prat på video", "client": false },
+    { "time": "11:30", "title": "NSY identit — Ukentlig møte", "client": false },
     { "time": "12:00", "title": "🥪 Lunch", "client": false },
-    { "time": "12:00", "title": "Hold: NewsLab", "client": true },
-    { "time": "15:30", "title": "Udir graphics for Harald", "client": false },
-    { "time": "16:00", "title": "Prep presentations for Nils + Karoline annual reviews", "client": false }
+    { "time": "12:00", "title": "Haircut", "client": false },
+    { "time": "12:30", "title": "Norad colour", "client": false },
+    { "time": "13:30", "title": "Fæbrik research", "client": false },
+    { "time": "14:30", "title": "NSY illy proposal + other bits Kristin sent", "client": false },
+    { "time": "15:00", "title": "Insurance", "client": false },
+    { "time": "16:00", "title": "Save the date for 🔔 JULEBORD 💥🎄🍸", "client": false }
   ],
   "action_items": [
-    "Decide on a replacement document font for the NSY Word templates, since Kristin Ålmo proposes Inter or Poppins instead of GT America.",
-    "Review the Etter planen draft Nils sent for a quick look after you left yesterday.",
-    "Go through the Etter planen text material Udir sent via Filesender.",
-    "Check team capacity for January and whether to hire an extra resource, as Linn suggested in #teamlederkanal.",
-    "Resolve the 8 December clash between the after:tech marketing session and Udir's all-day LSV workshop.",
-    "Prep the annual review presentations for Nils and Karoline."
+    "Prepare Arial versions of the NSY Word templates as agreed with Kristin Ålmo.",
+    "Confirm to Nils that the NB Skole delivery is print-ready plus digital PDFs by end of week.",
+    "Make a version of the UNS presentation with only the charter-trip idea for Linn to send to Elli and Fabian.",
+    "Start a design proposal for the Udir Leselyst digital boards/loops once the clips arrive, ready for Tuesday.",
+    "Check why emails to kvittering@newslab.no are bouncing, as Linn reported.",
+    "Go through the Etter planen text material and Aurora's feedback on the first design round.",
+    "Resolve the 8 December clash between the after:tech marketing session and Udir's LSV workshop."
   ],
   "needs_reply": [
-    { "source": "slack", "from": "Kristin Ålmo", "summary": "Proposes switching the template font to Inter or Poppins because embedded GT America doesn't suit their Word workflow." },
-    { "source": "slack", "from": "Nils Eivind Hausken", "summary": "Asked for a two-minute look and help with copy on Etter planen before sending it." },
-    { "source": "slack", "from": "Linn Isaksen", "summary": "Suggests checking capacity and considering an extra hire for January and the spring." },
+    { "source": "slack", "from": "Linn Isaksen", "summary": "Asks for a charter-trip-only version of the UNS presentation to send to Elli and Fabian." },
+    { "source": "slack", "from": "Ida Solheim-Olsen", "summary": "Needs a concrete deadline date for next week's Flytoget delivery (only has 'week 50')." },
+    { "source": "slack", "from": "Linn Isaksen", "summary": "Getting an error emailing kvittering@newslab.no and asks you to check it." },
+    { "source": "slack", "from": "Nils Eivind Hausken", "summary": "Waiting on your proper confirmation of NB Skole PDF format and deadline." },
     { "source": "gmail", "from": "Heidi Ødegaard Dolbakken (Udir)", "summary": "Invites you to the all-day LSV contributors' workshop on 8 December." },
     { "source": "gmail", "from": "ida@bureau.as", "summary": "Wants to schedule the 30u30 evaluation with Newslab." },
     { "source": "gmail", "from": "jonlf@after.tech", "summary": "Invite to after:tech tactical marketing discussions on Tue 8 Dec 11:00–12:30 needs an RSVP." },
