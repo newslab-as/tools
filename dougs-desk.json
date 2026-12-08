@@ -1,29 +1,30 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "meetings": [
-    { "time": "09:15", "title": "Internpolitisk kvarter (fhv. Akkurat nå! fhv. Hammertime)", "client": false },
-    { "time": "09:30", "title": "Teamledermøte", "client": false },
-    { "time": "10:30", "title": "Prepare Department Meeting", "client": false },
-    { "time": "11:00", "title": "Partnerprat med Even", "client": false },
-    { "time": "11:00", "title": "✏️ Design Dept — Ukentlig møte", "client": false },
-    { "time": "11:30", "title": "NSY identit — Ukentlig møte", "client": false },
-    { "time": "12:00", "title": "🥪 Lunch", "client": false },
-    { "time": "12:30", "title": "UDIR magasiner — Ukentlig møte", "client": false },
-    { "time": "13:00", "title": "Evaluering av 30u30 med Newslab", "client": true },
-    { "time": "14:00", "title": "Udir travel", "client": false },
-    { "time": "14:30", "title": "Designmøte Etter planen", "client": true },
-    { "time": "16:30", "title": "Norad colour", "client": false }
+    { "time": "08:30", "title": "Hold for Udir workshop", "client": false },
+    { "time": "09:00", "title": "Workshop alle bidragyterne LSV", "client": true },
+    { "time": "10:30", "title": "Travel back to NewsLab", "client": false },
+    { "time": "11:00", "title": "after:tech | tactical marketing discussions", "client": true },
+    { "time": "12:30", "title": "🥪 Lunch", "client": false },
+    { "time": "13:00", "title": "Norad timeline", "client": false },
+    { "time": "13:30", "title": "Customer Xmas cards", "client": false },
+    { "time": "14:00", "title": "Mastercardkvitteringer november", "client": false },
+    { "time": "15:00", "title": "Norad colour", "client": false },
+    { "time": "15:00", "title": "Udir leselyst", "client": false },
+    { "time": "16:00", "title": "Fæbrik research", "client": false },
+    { "time": "17:00", "title": "Insurance", "client": false }
   ],
   "action_items": [
-    "Prepare the short Etter planen design presentation for today's 14:30 Udir design meeting.",
-    "Make sure Nils works through Biljana's proof comments on the NB Skole nynorsk booklets (uploaded Sunday) so delivery can be invoiced by 15 December.",
-    "Read the updated LSV workshop agenda, prepare written answers and the 7-minute Newslab presentation for tomorrow's workshop.",
-    "Resolve the 8 December clash between the after:tech marketing session and Udir's LSV workshop.",
-    "Get all November Mastercard receipts in place before Tuesday's review with Linn (deadline Friday 11 December)."
+    "Bring written answers and the 7-minute Newslab presentation to this morning's Udir LSV workshop at Schweigaards gate 15.",
+    "Be back at the office for the 11:00 after:tech session with Jon and Sigurd on teaser, launch and 2027 content tactics.",
+    "Review Udir's feedback document on the first Etter planen design round that Aurora sent yesterday.",
+    "Have all November Mastercard receipts ready for the 14:00 review with Linn.",
+    "Grant after:tech the Figma access they have been waiting on."
   ],
   "needs_reply": [
-    { "source": "gmail", "from": "Heidi Ødegaard Dølbakken (Udir)", "summary": "Shared the updated LSV workshop agenda and asks Newslab to prepare a 7-minute presentation for tomorrow." },
-    { "source": "gmail", "from": "Marlene (marlene@after.tech)", "summary": "Requested view access to a Figma file via Figma." },
-    { "source": "gmail", "from": "Linn Isaksen", "summary": "Calendar invite for today's 11:00 'Partnerprat med Even' still awaits your RSVP." }
+    { "source": "gmail", "from": "Aurora Berg Heltzer (Udir)", "summary": "Sent written feedback on the first Etter planen design draft and expects a response on next steps." },
+    { "source": "gmail", "from": "Hanna Hereid Ringheim", "summary": "Looking for a permanent design role in the new year and asks if you know agencies hiring." },
+    { "source": "slack", "from": "after:tech (#after-tech-ext)", "summary": "Requested Figma access ASAP for an internal meeting and has not been granted it yet." },
+    { "source": "gmail", "from": "Heidi Ødegaard Dølbakken (Udir)", "summary": "Your RSVP to today's LSV workshop invite is still pending." }
   ]
 }
