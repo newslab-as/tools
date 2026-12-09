@@ -1,30 +1,30 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "meetings": [
-    { "time": "08:30", "title": "Hold for Udir workshop", "client": false },
-    { "time": "09:00", "title": "Workshop alle bidragyterne LSV", "client": true },
-    { "time": "10:30", "title": "Travel back to NewsLab", "client": false },
-    { "time": "11:00", "title": "after:tech | tactical marketing discussions", "client": true },
+    { "time": "09:15", "title": "Drodling: Fæbrik-ideer 🪡", "client": false },
+    { "time": "10:30", "title": "Vetuva chat", "client": false },
+    { "time": "11:00", "title": "After", "client": false },
+    { "time": "11:30", "title": "After", "client": false },
     { "time": "12:30", "title": "🥪 Lunch", "client": false },
-    { "time": "13:00", "title": "Norad timeline", "client": false },
-    { "time": "13:30", "title": "Customer Xmas cards", "client": false },
-    { "time": "14:00", "title": "Mastercardkvitteringer november", "client": false },
-    { "time": "15:00", "title": "Norad colour", "client": false },
-    { "time": "15:00", "title": "Udir leselyst", "client": false },
-    { "time": "16:00", "title": "Fæbrik research", "client": false },
-    { "time": "17:00", "title": "Insurance", "client": false }
+    { "time": "12:30", "title": "Mikael / Doug", "client": false },
+    { "time": "13:00", "title": "Trening som medisin", "client": true },
+    { "time": "14:00", "title": "Timepriser 2027 og overtidsbetaling", "client": false },
+    { "time": "14:00", "title": "Review NewsLab draft", "client": true },
+    { "time": "14:30", "title": "Prat om fordeling av filmprosjekter fremover", "client": false },
+    { "time": "15:15", "title": "Finish reviews for Karoline + Nils", "client": false }
   ],
   "action_items": [
-    "Bring written answers and the 7-minute Newslab presentation to this morning's Udir LSV workshop at Schweigaards gate 15.",
-    "Be back at the office for the 11:00 after:tech session with Jon and Sigurd on teaser, launch and 2027 content tactics.",
-    "Review Udir's feedback document on the first Etter planen design round that Aurora sent yesterday.",
-    "Have all November Mastercard receipts ready for the 14:00 review with Linn.",
-    "Grant after:tech the Figma access they have been waiting on."
+    "Send Kamilla (Udir) the updated Vetuva articles, covers and dialogue cards today as promised yesterday.",
+    "Prepare for the 13:00 NTNU kickoff for Trening som medisin with Nora Myrland and St. Olav.",
+    "Prepare for the 14:00 after:tech review of the NewsLab draft, which clashes with the internal Timepriser 2027 meeting.",
+    "Review the English version of the Norad script, which Norad says reads a bit flat.",
+    "Go through Udir's written feedback on the first Etter planen design round.",
+    "Finish the reviews for Karoline and Nils in the 15:15 block."
   ],
   "needs_reply": [
-    { "source": "gmail", "from": "Aurora Berg Heltzer (Udir)", "summary": "Sent written feedback on the first Etter planen design draft and expects a response on next steps." },
-    { "source": "gmail", "from": "Hanna Hereid Ringheim", "summary": "Looking for a permanent design role in the new year and asks if you know agencies hiring." },
-    { "source": "slack", "from": "after:tech (#after-tech-ext)", "summary": "Requested Figma access ASAP for an internal meeting and has not been granted it yet." },
-    { "source": "gmail", "from": "Heidi Ødegaard Dølbakken (Udir)", "summary": "Your RSVP to today's LSV workshop invite is still pending." }
+    { "source": "gmail", "from": "Fartein Rudjord (Norad)", "summary": "Asks you, as a native English speaker, to review and polish the English script translation." },
+    { "source": "gmail", "from": "Jon Lööf (after:tech)", "summary": "Asks whether 21 or 22 December works for a pre-Christmas meeting with Henrik to lock production and communication." },
+    { "source": "gmail", "from": "Aurora Berg Heltzer (Udir)", "summary": "Sent a feedback document on the first Etter planen design draft and is awaiting your response." },
+    { "source": "gmail", "from": "Hanna Hereid Ringheim", "summary": "Looking for a permanent design role in the new year and asks if you know agencies hiring." }
   ]
 }
