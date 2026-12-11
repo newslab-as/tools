@@ -1,30 +1,32 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-11",
   "meetings": [
-    { "time": "09:15", "title": "Drodling: Fæbrik-ideer 🪡", "client": false },
-    { "time": "10:30", "title": "Vetuva chat", "client": false },
-    { "time": "11:00", "title": "After", "client": false },
-    { "time": "11:30", "title": "After", "client": false },
-    { "time": "12:30", "title": "🥪 Lunch", "client": false },
-    { "time": "12:30", "title": "Mikael / Doug", "client": false },
-    { "time": "13:00", "title": "Trening som medisin", "client": true },
-    { "time": "14:00", "title": "Timepriser 2027 og overtidsbetaling", "client": false },
-    { "time": "14:00", "title": "Review NewsLab draft", "client": true },
-    { "time": "14:30", "title": "Prat om fordeling av filmprosjekter fremover", "client": false },
-    { "time": "15:15", "title": "Finish reviews for Karoline + Nils", "client": false }
+    { "time": "09:00", "title": "Customer Xmas cards", "client": false },
+    { "time": "10:00", "title": "After updates", "client": false },
+    { "time": "11:00", "title": "Norad timeline", "client": false },
+    { "time": "12:00", "title": "🥪 Lunch", "client": false },
+    { "time": "12:30", "title": "NSY illy proposal + other bits Kristin sent", "client": false },
+    { "time": "13:00", "title": "Mikael / Doug", "client": false },
+    { "time": "13:30", "title": "Karoline annual review prep", "client": false },
+    { "time": "14:00", "title": "KH x After website - Feedback session", "client": true },
+    { "time": "14:00", "title": "Hold for Kurpa + After meeting", "client": false },
+    { "time": "15:00", "title": "Vinlotto! 🍷", "client": false },
+    { "time": "15:00", "title": "Norad colour", "client": false }
   ],
   "action_items": [
-    "Send Kamilla (Udir) the updated Vetuva articles, covers and dialogue cards today as promised yesterday.",
-    "Prepare for the 13:00 NTNU kickoff for Trening som medisin with Nora Myrland and St. Olav.",
-    "Prepare for the 14:00 after:tech review of the NewsLab draft, which clashes with the internal Timepriser 2027 meeting.",
-    "Review the English version of the Norad script, which Norad says reads a bit flat.",
+    "Review and polish the English version of the Norad script, which Norad says reads a bit flat.",
+    "Prepare for the 14:00 KH x After website feedback session with Kurppa Hosk and after:tech.",
     "Go through Udir's written feedback on the first Etter planen design round.",
-    "Finish the reviews for Karoline and Nils in the 15:15 block."
+    "Read Merete Carlsen's Sommerles brief and Mikael's notes ahead of Monday's NB meeting.",
+    "Prepare for Karoline's annual review in the 13:30 block.",
+    "Go through the NSY illy proposal and the other material Kristin sent.",
+    "Help Linn and Julie work out which November receipts the accountant is missing."
   ],
   "needs_reply": [
     { "source": "gmail", "from": "Fartein Rudjord (Norad)", "summary": "Asks you, as a native English speaker, to review and polish the English script translation." },
-    { "source": "gmail", "from": "Jon Lööf (after:tech)", "summary": "Asks whether 21 or 22 December works for a pre-Christmas meeting with Henrik to lock production and communication." },
-    { "source": "gmail", "from": "Aurora Berg Heltzer (Udir)", "summary": "Sent a feedback document on the first Etter planen design draft and is awaiting your response." },
-    { "source": "gmail", "from": "Hanna Hereid Ringheim", "summary": "Looking for a permanent design role in the new year and asks if you know agencies hiring." }
+    { "source": "gmail", "from": "Jon Lööf (after:tech)", "summary": "Asks whether 21 or 22 December works for a pre-Christmas meeting to lock production and communication." },
+    { "source": "gmail", "from": "Aurora Berg Heltzer (Udir)", "summary": "Sent feedback on the first Etter planen design draft and is awaiting your response." },
+    { "source": "gmail", "from": "Hanna Hereid Ringheim", "summary": "Looking for a permanent design role in the new year and asks if you know agencies hiring." },
+    { "source": "slack", "from": "Jan Tore", "summary": "Asks which Fridays in late January or early February work for the group get-together." }
   ]
 }
