@@ -1,30 +1,34 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "meetings": [
-    { "time": "09:00", "title": "Vetuva notes", "client": false },
-    { "time": "09:30", "title": "NSY brand manual", "client": false },
-    { "time": "11:30", "title": "NSY illy proposal + other bits Kristin sent", "client": false },
+    { "time": "09:15", "title": "Vetuva + Norad emails", "client": false },
+    { "time": "09:45", "title": "Fæbrik!", "client": false },
+    { "time": "10:30", "title": "Karoline annual review prep", "client": false },
+    { "time": "11:00", "title": "UDIR magasiner — Ukentlig møte", "client": false },
+    { "time": "11:30", "title": "NewsLab x After", "client": true },
     { "time": "12:00", "title": "🥪 Lunch", "client": false },
     { "time": "12:30", "title": "Norad Animation Status", "client": true },
-    { "time": "13:00", "title": "Fæbrik", "client": false },
-    { "time": "14:00", "title": "NTNU", "client": false },
-    { "time": "15:00", "title": "Design Dept presentation", "client": false },
-    { "time": "16:00", "title": "Udir + NTNU kurs planlegging", "client": false },
-    { "time": "19:00", "title": "Insurance + WiFi", "client": false }
+    { "time": "13:00", "title": "Redaksjon interne kanaler", "client": false },
+    { "time": "13:00", "title": "Call airline", "client": false },
+    { "time": "13:30", "title": "Fæbrik", "client": false },
+    { "time": "13:30", "title": "Leselyst graphics", "client": false },
+    { "time": "14:30", "title": "End of year summary", "client": false },
+    { "time": "15:30", "title": "Design Dept presentation", "client": false },
+    { "time": "16:30", "title": "Ideas for end of year newsletter", "client": false },
+    { "time": "18:00", "title": "Design Dept presentation", "client": false },
+    { "time": "20:00", "title": "Insurance + WiFi", "client": false }
   ],
   "action_items": [
-    "Write up Vetuva notes and continue work on the NSY brand manual.",
-    "Review the illy proposal and other material Kristin sent for NSY.",
-    "Review Nils's second draft of the Etter planen Figma slides.",
-    "Go through the After background and communications hierarchy docs Snorre forwarded and develop product film ideas before Wednesday's NewsLab x After meeting.",
-    "Plan the NTNU course start-up phase with Torgeir so the team can update NTNU and St. Olavs on Wednesday as promised.",
-    "Prepare the 15:00 Design Dept presentation and start on the Fæbrik pitch presentation for Wednesday 09:45."
+    "Finish the Fæbrik pitch presentation (approach, research, concrete ideas and price packages) for the 09:45 meeting.",
+    "Send Udir the Leselyst advice presentation options as static versions for approval, using «Se flere leseråd på udir.no» on the final end card.",
+    "Give Norad feedback on Gudrun's voice recording, asking for a warmer read and matching English and Norwegian lengths.",
+    "Have Nils build a presentation page comparing the extra front-cover image options Udir requested for Etter planen.",
+    "Lay out the client \"year in review\" email for Friday once Linn sends the text, using last year's Christmas gift list for recipients.",
+    "Prepare for the NewsLab x After sync with the rewritten film concepts and agree with Marlene who does which launch assets."
   ],
   "needs_reply": [
-    { "source": "slack", "from": "Nils Eivind Hausken", "summary": "Asked you to look through the second draft of Etter planen and confirm it's OK." },
-    { "source": "gmail", "from": "Linn Isaksen", "summary": "Wants your opinion on a motion designer from The Oslo Company before she replies to him." },
-    { "source": "gmail", "from": "Marlene Nilsen (After)", "summary": "Sent an invite for NewsLab x After on Wednesday 16 Dec at 11:30 that needs an RSVP." },
-    { "source": "gmail", "from": "Ida Myhre (Bureau)", "summary": "Invited you to the 30 under 30 evaluation meeting at Bureau and is awaiting your response." },
-    { "source": "gmail", "from": "Sigurd Gran-Jansen (After)", "summary": "Waiting to hear who's doing what on the launch assets once you and Marlene have synced." }
+    { "source": "gmail", "from": "Sigurd Gran-Jansen (After)", "summary": "Waiting to hear who's doing what on the marketing assets once you and Marlene have synced." },
+    { "source": "gmail", "from": "Torgeir Gjendem Mortensen", "summary": "Shared Gudrun's Norad voice recording and wants input before feedback goes to Norad today." },
+    { "source": "slack", "from": "Linn Isaksen", "summary": "Suggested using last year's Christmas gift list plus adviser additions for the year-in-review mailing list." }
   ]
 }
