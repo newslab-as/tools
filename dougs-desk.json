@@ -1,34 +1,28 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "meetings": [
-    { "time": "09:15", "title": "Vetuva + Norad emails", "client": false },
-    { "time": "09:45", "title": "Fæbrik!", "client": false },
-    { "time": "10:30", "title": "Karoline annual review prep", "client": false },
-    { "time": "11:00", "title": "UDIR magasiner — Ukentlig møte", "client": false },
-    { "time": "11:30", "title": "NewsLab x After", "client": true },
+    { "time": "08:00", "title": "Call airline", "client": false },
+    { "time": "09:00", "title": "🍎✨Julefrokost og filmvisning i Redhook 🎄🥨", "client": false },
+    { "time": "11:00", "title": "Prat om mulig designhjelp på nyåret", "client": true },
     { "time": "12:00", "title": "🥪 Lunch", "client": false },
     { "time": "12:30", "title": "Norad Animation Status", "client": true },
-    { "time": "13:00", "title": "Redaksjon interne kanaler", "client": false },
-    { "time": "13:00", "title": "Call airline", "client": false },
-    { "time": "13:30", "title": "Fæbrik", "client": false },
-    { "time": "13:30", "title": "Leselyst graphics", "client": false },
-    { "time": "14:30", "title": "End of year summary", "client": false },
-    { "time": "15:30", "title": "Design Dept presentation", "client": false },
-    { "time": "16:30", "title": "Ideas for end of year newsletter", "client": false },
-    { "time": "18:00", "title": "Design Dept presentation", "client": false },
-    { "time": "20:00", "title": "Insurance + WiFi", "client": false }
+    { "time": "13:00", "title": "Fæbrik", "client": false },
+    { "time": "14:00", "title": "Updated timelines for Udir magasiner", "client": false },
+    { "time": "14:30", "title": "Partnermøte for november", "client": true },
+    { "time": "16:00", "title": "Cards and bits for Karoline and Nils", "client": false },
+    { "time": "17:00", "title": "Ride?", "client": false },
+    { "time": "19:00", "title": "Insurance + WiFi", "client": false }
   ],
   "action_items": [
-    "Finish the Fæbrik pitch presentation (approach, research, concrete ideas and price packages) for the 09:45 meeting.",
-    "Send Udir the Leselyst advice presentation options as static versions for approval, using «Se flere leseråd på udir.no» on the final end card.",
-    "Give Norad feedback on Gudrun's voice recording, asking for a warmer read and matching English and Norwegian lengths.",
-    "Have Nils build a presentation page comparing the extra front-cover image options Udir requested for Etter planen.",
-    "Lay out the client \"year in review\" email for Friday once Linn sends the text, using last year's Christmas gift list for recipients.",
-    "Prepare for the NewsLab x After sync with the rewritten film concepts and agree with Marlene who does which launch assets."
+    "Send Kristin Ålmo the image-usage wording from the brand guidelines before the strategy document goes live on their site this morning.",
+    "Once Fartein confirms Norad's Figma comments are done, start updating the animation to match the latest design changes.",
+    "Help Joakim connect his Figma film site to Ymer's server/website, as Julie asked.",
+    "Respond to Marlene's invites for Friday's NewsLab x After film concept session and the KH x After website check-in.",
+    "Prepare updated timelines for the Udir magazines in the 14:00 block.",
+    "Watch for Jens's printer confirmation on the King Crab Caviar labels (painted tins, 76mm and 52mm files sent)."
   ],
   "needs_reply": [
-    { "source": "gmail", "from": "Sigurd Gran-Jansen (After)", "summary": "Waiting to hear who's doing what on the marketing assets once you and Marlene have synced." },
-    { "source": "gmail", "from": "Torgeir Gjendem Mortensen", "summary": "Shared Gudrun's Norad voice recording and wants input before feedback goes to Norad today." },
-    { "source": "slack", "from": "Linn Isaksen", "summary": "Suggested using last year's Christmas gift list plus adviser additions for the year-in-review mailing list." }
+    { "source": "slack", "from": "Kristin Ålmo", "summary": "Their strategy was approved and goes online this morning, so they urgently need the image-usage wording if it's ready." },
+    { "source": "gmail", "from": "Marlene Nilsen (After)", "summary": "Invited you to two After meetings on Friday 18 Dec (film concept 12:30 and KH website check-in 13:30) that still need a response." }
   ]
 }
