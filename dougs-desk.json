@@ -1,28 +1,29 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "meetings": [
-    { "time": "08:00", "title": "Call airline", "client": false },
-    { "time": "09:00", "title": "🍎✨Julefrokost og filmvisning i Redhook 🎄🥨", "client": false },
-    { "time": "11:00", "title": "Prat om mulig designhjelp på nyåret", "client": true },
-    { "time": "12:00", "title": "🥪 Lunch", "client": false },
-    { "time": "12:30", "title": "Norad Animation Status", "client": true },
-    { "time": "13:00", "title": "Fæbrik", "client": false },
-    { "time": "14:00", "title": "Updated timelines for Udir magasiner", "client": false },
-    { "time": "14:30", "title": "Partnermøte for november", "client": true },
-    { "time": "16:00", "title": "Cards and bits for Karoline and Nils", "client": false },
-    { "time": "17:00", "title": "Ride?", "client": false },
-    { "time": "19:00", "title": "Insurance + WiFi", "client": false }
+    { "time": "09:00", "title": "Cards and bits for Karoline and Nils", "client": false },
+    { "time": "09:30", "title": "After", "client": false },
+    { "time": "10:30", "title": "Norad Animation Status", "client": true },
+    { "time": "11:00", "title": "🥪 Lunch", "client": false },
+    { "time": "12:00", "title": "Updated timelines for Udir magasiner", "client": false },
+    { "time": "12:30", "title": "NewsLab x After: film concept", "client": true },
+    { "time": "13:30", "title": "KH x After Website Check-in", "client": true },
+    { "time": "14:00", "title": "Udir magasiner prat", "client": true },
+    { "time": "14:00", "title": "NSY brand manual", "client": false },
+    { "time": "15:00", "title": "Vinlotto! 🍷", "client": false }
   ],
   "action_items": [
-    "Send Kristin Ålmo the image-usage wording from the brand guidelines before the strategy document goes live on their site this morning.",
-    "Once Fartein confirms Norad's Figma comments are done, start updating the animation to match the latest design changes.",
-    "Help Joakim connect his Figma film site to Ymer's server/website, as Julie asked.",
-    "Respond to Marlene's invites for Friday's NewsLab x After film concept session and the KH x After website check-in.",
-    "Prepare updated timelines for the Udir magazines in the 14:00 block.",
-    "Watch for Jens's printer confirmation on the King Crab Caviar labels (painted tins, 76mm and 52mm files sent)."
+    "Review the Udir Leselyst final films and confirm whether the end card is on brand, noting the image glitch around 01:50 in the 9:16 main film.",
+    "Decide with August and Mikael whether the Udir end card should change from \"Se flere leseråd\" to \"Se leseråd\".",
+    "Agree with Torgeir who sends the 14 January 11:00 invite to NTNU/St. Olavs, including the wider faggruppe.",
+    "Brief Isak on taking over the Udir magazines in January at the agreed 950 kr/hour rate.",
+    "Continue updating the Norad animation once Fartein's Figma comments are confirmed complete.",
+    "Work on the NSY brand manual in the 14:00 block."
   ],
   "needs_reply": [
-    { "source": "slack", "from": "Kristin Ålmo", "summary": "Their strategy was approved and goes online this morning, so they urgently need the image-usage wording if it's ready." },
-    { "source": "gmail", "from": "Marlene Nilsen (After)", "summary": "Invited you to two After meetings on Friday 18 Dec (film concept 12:30 and KH website check-in 13:30) that still need a response." }
+    { "source": "slack", "from": "Ida Solheim-Olsen", "summary": "Asks whether the Udir Leselyst end card looks good and on brand, and flags an image glitch around 01:50." },
+    { "source": "slack", "from": "Mikael Lunde", "summary": "Asks whether the Udir end card text should change to \"Se leseråd\" now that the reading-tip posters were dropped." },
+    { "source": "gmail", "from": "Nora Lilly Myrland (NTNU)", "summary": "Confirmed 14 January 11:00 works and asks whether she or NewsLab should send the invite." },
+    { "source": "slack", "from": "Nils Eivind Hausken", "summary": "Proposed meeting at Mathallen at 11 today, which overlaps your lunch and comes before your 12:30 meeting." }
   ]
 }
